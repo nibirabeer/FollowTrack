@@ -1,32 +1,23 @@
-# React + TypeScript + Vite
+# FollowTrack
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+FollowTrack helps you review your Instagram connections using data you export from Instagram. Import an export, save account snapshots, and compare them to see who followed or unfollowed between snapshots, who you follow without a follow-back, and other connection changes.
 
-Currently, two official plugins are available:
+It also lets you browse and search categories in an Instagram data export, including messages, account activity, media, and insights. Data is processed in the browser and saved locally. FollowTrack does not ask for your Instagram password or scrape Instagram.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Run locally
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Open the local URL printed by Vite. To create a production build:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Stack
+
+React, TypeScript, Vite, Tailwind CSS, and JSZip.
